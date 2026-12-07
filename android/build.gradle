@@ -1,0 +1,58 @@
+buildscript {
+  ext.m3eExt = { name, fallback -> rootProject.ext.has(name) ? rootProject.ext.get(name) : fallback }
+  repositories {
+    google()
+    mavenCentral()
+  }
+  dependencies {
+    classpath("com.android.tools.build:gradle:8.8.2")
+    classpath("org.jetbrains.kotlin:kotlin-gradle-plugin:${m3eExt('kotlinVersion', '2.1.20')}")
+    classpath("org.jetbrains.kotlin.plugin.compose:org.jetbrains.kotlin.plugin.compose.gradle.plugin:${m3eExt('kotlinVersion', '2.1.20')}")
+  }
+}
+
+apply plugin: 'com.android.library'
+apply plugin: 'org.jetbrains.kotlin.android'
+apply plugin: 'org.jetbrains.kotlin.plugin.compose'
+// Runs codegen for the Fabric component spec (see codegenConfig in package.json).
+apply plugin: 'com.facebook.react'
+
+android {
+  namespace 'com.m3e'
+  compileSdk m3eExt('compileSdkVersion', 36)
+  defaultConfig {
+    minSdk m3eExt('minSdkVersion', 24)
+    targetSdk m3eExt('targetSdkVersion', 36)
+    consumerProguardFiles 'proguard-rules.pro'
+  }
+  buildFeatures {
+    compose true
+  }
+  compileOptions {
+    sourceCompatibility JavaVersion.VERSION_17
+    targetCompatibility JavaVersion.VERSION_17
+  }
+  kotlinOptions {
+    jvmTarget = '17'
+  }
+  lint {
+    abortOnError false
+  }
+}
+
+repositories {
+  google()
+  mavenCentral()
+}
+
+dependencies {
+  implementation 'com.facebook.react:react-android'
+  // The official Material 3 Expressive implementation.
+  implementation 'androidx.compose.material3:material3:1.5.0'
+  implementation 'androidx.graphics:graphics-shapes:1.1.0'
+  // Core icon set. Set `m3eExtendedIcons=true` in android/gradle.properties to resolve every Material icon by name.
+  implementation 'androidx.compose.material:material-icons-core:1.7.8'
+  if (rootProject.findProperty('m3eExtendedIcons') == 'true') {
+    implementation 'androidx.compose.material:material-icons-extended:1.7.8'
+  }
+}

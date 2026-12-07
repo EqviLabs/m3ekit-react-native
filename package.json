@@ -1,0 +1,269 @@
+{
+  "name": "react-native-m3ekit",
+  "version": "0.1.0",
+  "description": "Material 3 Expressive for React Native (bare and Expo): native SwiftUI on iOS, Jetpack Compose on Android. Tokenized, tree-shakable, use one component or all.",
+  "main": "build/index.js",
+  "types": "build/index.d.ts",
+  "react-native": "src/index.ts",
+  "scripts": {
+    "build": "tsc",
+    "clean": "rm -rf build",
+    "prepare": "node scripts/sync-swift.mjs && tsc",
+    "lint": "eslint src/",
+    "typecheck": "tsc --noEmit",
+    "gen:tokens": "node scripts/gen-swift-kotlin-baseline.mjs",
+    "sync:swift": "node scripts/sync-swift.mjs",
+    "gen:seed-fixtures": "node scripts/gen-seed-fixtures.mjs"
+  },
+  "keywords": [
+    "react-native",
+    "material",
+    "material-3",
+    "material-you",
+    "m3",
+    "m3e",
+    "material-3-expressive",
+    "swiftui",
+    "jetpack-compose",
+    "design-system",
+    "design-tokens",
+    "loading-indicator",
+    "fabric",
+    "new-architecture"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/EqviLabs/m3ekit-react-native.git"
+  },
+  "bugs": {
+    "url": "https://github.com/EqviLabs/m3ekit-react-native/issues"
+  },
+  "author": "EqviLabs (https://eqvilabs.com)",
+  "license": "MIT",
+  "homepage": "https://m3ekit.eqvilabs.com/docs/react-native",
+  "dependencies": {
+    "@material/material-color-utilities": "^0.4.0"
+  },
+  "devDependencies": {
+    "@types/react": "~19.3.0",
+    "eslint": "~9.39.4",
+    "eslint-config-universe": "^16.1.2",
+    "prettier": "^3.0.0",
+    "react": "19.3.0",
+    "react-native": "0.88.1",
+    "typescript": "~6.0.3"
+  },
+  "peerDependencies": {
+    "react": "*",
+    "react-native": ">=0.80.0"
+  },
+  "exports": {
+    ".": {
+      "types": "./build/index.d.ts",
+      "react-native": "./src/index.ts",
+      "default": "./build/index.js"
+    },
+    "./tokens": {
+      "types": "./build/tokens/index.d.ts",
+      "react-native": "./src/tokens/index.ts",
+      "default": "./build/tokens/index.js"
+    },
+    "./theme": {
+      "types": "./build/theme/index.d.ts",
+      "react-native": "./src/theme/index.ts",
+      "default": "./build/theme/index.js"
+    },
+    "./loading-indicator": {
+      "types": "./build/components/LoadingIndicator/index.d.ts",
+      "react-native": "./src/components/LoadingIndicator/index.ts",
+      "default": "./build/components/LoadingIndicator/index.js"
+    },
+    "./progress": {
+      "types": "./build/components/WavyProgress/index.d.ts",
+      "react-native": "./src/components/WavyProgress/index.ts",
+      "default": "./build/components/WavyProgress/index.js"
+    },
+    "./button": {
+      "types": "./build/components/Button/index.d.ts",
+      "react-native": "./src/components/Button/index.ts",
+      "default": "./build/components/Button/index.js"
+    },
+    "./icon-button": {
+      "types": "./build/components/IconButton/index.d.ts",
+      "react-native": "./src/components/IconButton/index.ts",
+      "default": "./build/components/IconButton/index.js"
+    },
+    "./fab": {
+      "types": "./build/components/Fab/index.d.ts",
+      "react-native": "./src/components/Fab/index.ts",
+      "default": "./build/components/Fab/index.js"
+    },
+    "./fab-menu": {
+      "types": "./build/components/FabMenu/index.d.ts",
+      "react-native": "./src/components/FabMenu/index.ts",
+      "default": "./build/components/FabMenu/index.js"
+    },
+    "./split-button": {
+      "types": "./build/components/SplitButton/index.d.ts",
+      "react-native": "./src/components/SplitButton/index.ts",
+      "default": "./build/components/SplitButton/index.js"
+    },
+    "./button-group": {
+      "types": "./build/components/ButtonGroup/index.d.ts",
+      "react-native": "./src/components/ButtonGroup/index.ts",
+      "default": "./build/components/ButtonGroup/index.js"
+    },
+    "./material-shape": {
+      "types": "./build/components/MaterialShape/index.d.ts",
+      "react-native": "./src/components/MaterialShape/index.ts",
+      "default": "./build/components/MaterialShape/index.js"
+    },
+    "./menu": {
+      "types": "./build/components/Menu/index.d.ts",
+      "react-native": "./src/components/Menu/index.ts",
+      "default": "./build/components/Menu/index.js"
+    },
+    "./icon": {
+      "types": "./build/components/Icon/index.d.ts",
+      "react-native": "./src/components/Icon/index.ts",
+      "default": "./build/components/Icon/index.js"
+    },
+    "./switch": {
+      "types": "./build/components/Switch/index.d.ts",
+      "react-native": "./src/components/Switch/index.ts",
+      "default": "./build/components/Switch/index.js"
+    },
+    "./checkbox": {
+      "types": "./build/components/Checkbox/index.d.ts",
+      "react-native": "./src/components/Checkbox/index.ts",
+      "default": "./build/components/Checkbox/index.js"
+    },
+    "./radio-button": {
+      "types": "./build/components/RadioButton/index.d.ts",
+      "react-native": "./src/components/RadioButton/index.ts",
+      "default": "./build/components/RadioButton/index.js"
+    },
+    "./slider": {
+      "types": "./build/components/Slider/index.d.ts",
+      "react-native": "./src/components/Slider/index.ts",
+      "default": "./build/components/Slider/index.js"
+    },
+    "./chip": {
+      "types": "./build/components/Chip/index.d.ts",
+      "react-native": "./src/components/Chip/index.ts",
+      "default": "./build/components/Chip/index.js"
+    },
+    "./tabs": {
+      "types": "./build/components/Tabs/index.d.ts",
+      "react-native": "./src/components/Tabs/index.ts",
+      "default": "./build/components/Tabs/index.js"
+    },
+    "./navigation-bar": {
+      "types": "./build/components/NavigationBar/index.d.ts",
+      "react-native": "./src/components/NavigationBar/index.ts",
+      "default": "./build/components/NavigationBar/index.js"
+    },
+    "./navigation-rail": {
+      "types": "./build/components/NavigationRail/index.d.ts",
+      "react-native": "./src/components/NavigationRail/index.ts",
+      "default": "./build/components/NavigationRail/index.js"
+    },
+    "./toolbar": {
+      "types": "./build/components/Toolbar/index.d.ts",
+      "react-native": "./src/components/Toolbar/index.ts",
+      "default": "./build/components/Toolbar/index.js"
+    },
+    "./top-app-bar": {
+      "types": "./build/components/TopAppBar/index.d.ts",
+      "react-native": "./src/components/TopAppBar/index.ts",
+      "default": "./build/components/TopAppBar/index.js"
+    },
+    "./carousel": {
+      "types": "./build/components/Carousel/index.d.ts",
+      "react-native": "./src/components/Carousel/index.ts",
+      "default": "./build/components/Carousel/index.js"
+    },
+    "./card": {
+      "types": "./build/components/Card/index.d.ts",
+      "react-native": "./src/components/Card/index.ts",
+      "default": "./build/components/Card/index.js"
+    },
+    "./list-item": {
+      "types": "./build/components/ListItem/index.d.ts",
+      "react-native": "./src/components/ListItem/index.ts",
+      "default": "./build/components/ListItem/index.js"
+    },
+    "./divider": {
+      "types": "./build/components/Divider/index.d.ts",
+      "react-native": "./src/components/Divider/index.ts",
+      "default": "./build/components/Divider/index.js"
+    },
+    "./badge": {
+      "types": "./build/components/Badge/index.d.ts",
+      "react-native": "./src/components/Badge/index.ts",
+      "default": "./build/components/Badge/index.js"
+    },
+    "./text-field": {
+      "types": "./build/components/TextField/index.d.ts",
+      "react-native": "./src/components/TextField/index.ts",
+      "default": "./build/components/TextField/index.js"
+    },
+    "./search-bar": {
+      "types": "./build/components/SearchBar/index.d.ts",
+      "react-native": "./src/components/SearchBar/index.ts",
+      "default": "./build/components/SearchBar/index.js"
+    },
+    "./dialog": {
+      "types": "./build/components/Dialog/index.d.ts",
+      "react-native": "./src/components/Dialog/index.ts",
+      "default": "./build/components/Dialog/index.js"
+    },
+    "./bottom-sheet": {
+      "types": "./build/components/BottomSheet/index.d.ts",
+      "react-native": "./src/components/BottomSheet/index.ts",
+      "default": "./build/components/BottomSheet/index.js"
+    },
+    "./snackbar": {
+      "types": "./build/components/Snackbar/index.d.ts",
+      "react-native": "./src/components/Snackbar/index.ts",
+      "default": "./build/components/Snackbar/index.js"
+    },
+    "./tooltip": {
+      "types": "./build/components/Tooltip/index.d.ts",
+      "react-native": "./src/components/Tooltip/index.ts",
+      "default": "./build/components/Tooltip/index.js"
+    },
+    "./package.json": "./package.json",
+    "./app.plugin.js": "./app.plugin.js"
+  },
+  "sideEffects": false,
+  "files": [
+    "NOTICE",
+    "app.plugin.js",
+    "react-native.config.js",
+    "react-native-m3ekit.podspec",
+    "build",
+    "src",
+    "ios",
+    "android/src",
+    "android/build.gradle",
+    "android/proguard-rules.pro",
+    "!**/__tests__",
+    "!android/build",
+    "!ios/build"
+  ],
+  "codegenConfig": {
+    "name": "RNM3ESpec",
+    "type": "components",
+    "jsSrcsDir": "src/specs",
+    "android": {
+      "javaPackageName": "com.m3e"
+    },
+    "ios": {
+      "componentProvider": {
+        "M3EView": "M3EViewComponentView",
+        "M3EShapeClipView": "M3EShapeClipComponentView"
+      }
+    }
+  }
+}
