@@ -12,7 +12,7 @@ Pod::Spec.new do |s|
   s.homepage       = package['homepage']
   s.platforms      = { :ios => '16.4' }
   s.swift_version  = '5.9'
-  s.source         = { :git => package['repository']['url'], :tag => s.version.to_s }
+  s.source         = { :git => package['repository']['url'].sub(/^git\+/, ''), :tag => s.version.to_s }
   s.source_files   = 'ios/**/*.{h,m,mm,swift}'
   s.pod_target_xcconfig = { 'DEFINES_MODULE' => 'YES' }
 

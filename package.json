@@ -33,7 +33,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/EqviLabs/m3ekit-react-native.git"
+    "url": "git+https://github.com/EqviLabs/m3ekit-react-native.git"
   },
   "bugs": {
     "url": "https://github.com/EqviLabs/m3ekit-react-native/issues"
